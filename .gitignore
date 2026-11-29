@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build outputs and frontend dependencies
+/build/
+/dist/
+/src/ui/node_modules/
+/src/ui/dist/
+
+# Local configuration and logs
+.idea/
+.vscode/
+.env
+.env.*
+*.log
+
+# Development-only material
+/tests/
+/tools/
+/evidence/
+/pytest.ini
+/src/ui/tests/
+
+# Unused native-server adapters depend on development tools
+/src/core/native.py
+/src/core/native_project.py
